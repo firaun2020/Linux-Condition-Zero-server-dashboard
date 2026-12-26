@@ -1,0 +1,17 @@
+# Publish only the dashboard, launcher, and documentation.
+/*
+!/.gitignore
+!/app.py
+!/run.sh
+!/README.md
+!/docs/
+/docs/*
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/main.png
+!/docs/screenshots/configure.png
+
+# Game assets and local settings must stay private.
+/czero/
+/hlds_run
+/.hlds-settings.json
